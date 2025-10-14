@@ -1,0 +1,181 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap");
+
+body {
+  font-family: "Inter", sans-serif;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.container {
+  background-color: #ffffff;
+  padding: 40px;
+  border-radius: 16px;
+  width: 60% !important;
+  height: 28em;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1),
+    0 10px 10px -5px rgba(0, 0, 0, 0.04);
+  border: 1px solid #e2e8f0;
+}
+
+h1 {
+  font-size: 1.7rem !important;
+  font-weight: 700;
+  color: #2d3748;
+  margin-bottom: 30px !important;
+  text-align: center;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.form-group {
+  margin-bottom: 25px;
+  width: 100%;
+}
+
+label {
+  display: block;
+  font-weight: 600;
+  color: #4a5568;
+  margin-bottom: 10px;
+  font-size: 1.1rem;
+}
+
+input[type="file"] {
+  height: 8em;
+  width: 100%;
+  font-size: 1rem;
+  font-weight: 500;
+  color: #4a5568;
+  background-color: #f7fafc;
+  border: 2px dashed #cbd5e0;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+  text-align: center;
+  padding: 40px;
+}
+
+input[type="file"]::file-selector-button {
+  color: #ffffff;
+  border: none;
+  background: linear-gradient(135deg, #4299e1, #3182ce);
+  padding: 12px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  margin-right: 15px;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 4px rgba(66, 153, 225, 0.3);
+}
+
+input[type="file"]::file-selector-button:hover {
+  background: linear-gradient(135deg, #3182ce, #2b6cb0);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 8px rgba(66, 153, 225, 0.4);
+}
+
+input[type="file"]:hover {
+  border-color: #4299e1;
+  background-color: #edf2f7;
+}
+
+input[type="file"]:focus {
+  outline: none;
+  border-color: #4299e1;
+  box-shadow: 0 0 0 3px rgba(66, 153, 225, 0.1);
+}
+
+.button-container {
+  display: flex;
+  justify-content: flex-end;
+}
+
+button {
+  width: 20%;
+  padding: 12px !important;
+  background: linear-gradient(135deg, #48bb78, #38a169) !important;
+  color: white !important;
+  font-weight: 600;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  border: none;
+  box-shadow: 0 2px 4px rgba(72, 187, 120, 0.3);
+}
+
+button:hover {
+  background: linear-gradient(135deg, #38a169, #2f855a) !important;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 8px rgba(72, 187, 120, 0.4);
+}
+
+button:active {
+  transform: translateY(0);
+}
+
+button:disabled {
+  background: #a0aec0 !important;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+.message-box {
+  margin-top: 20px;
+  padding: 16px;
+  border-radius: 10px;
+  font-weight: 600;
+  display: none;
+  text-align: center;
+  animation: slideIn 0.3s ease;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.message-box.success {
+  background: linear-gradient(135deg, #c6f6d5, #9ae6b4);
+  color: #22543d;
+  border: 2px solid #48bb78;
+}
+
+.message-box.error {
+  background: linear-gradient(135deg, #fed7d7, #feb2b2);
+  color: #742a2a;
+  border: 2px solid #f56565;
+}
+
+.message-box.alert {
+  background: linear-gradient(135deg, #fefcbf, #faf089);
+  color: #744210;
+  border: 2px solid #ecc94b;
+}
+
+.container::before {
+  content: "📁";
+  font-size: 3rem;
+  text-align: center;
+  display: block;
+  margin-bottom: 10px;
+  opacity: 0.8;
+}
+
+* {
+  transition: all 0.2s ease;
+}
